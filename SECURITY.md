@@ -15,3 +15,10 @@ ChaskaLLM is the CPU Soft Shield mouth **source**. Public GGUF weights live on H
 ## Model / weight claims
 
 Do not overwrite production weights without Stephen `GO WEIGHT`. Card-only or untrained artifacts must stay labeled `NOT_TRAINED` / `CARD_ONLY` — never stub-fill weights.
+
+## Reporting a Vulnerability
+
+Report suspected vulnerabilities privately to security@szlholdings.com,
+or via the GitHub private advisory form:
+
+https://github.com/szl-holdings/ChaskaLLM/security/advisories/new
