@@ -19,6 +19,10 @@ Proof: [a11oy.net](https://a11oy.net)
 **Try:** [chaskaclaw.com/chat](https://www.chaskaclaw.com/chat/)  
 **Status:** Packaging + serving source in GitHub · GGUF weights on Hugging Face · **feature expansion deferred** per owner priority reset
 
+## Scope and data boundary
+
+The README excerpt does not establish that ChaskaLLM is not a clinical tool. Clinical use, patient data, PHI, and synthetic-only data requirements are UNKNOWN. Packaging and serving source are in GitHub; large GGUF weights are on Hugging Face and are not stored in Git.
+
 ## What this repo is
 
 | Path | Role |
@@ -44,6 +48,15 @@ Proof: [a11oy.net](https://a11oy.net)
 
 Caller prompts use llama.cpp's binary prompt-file option. See
 [the prompt transport contract and deployment compatibility requirements](docs/CLI-PROMPT-TRANSPORT.md).
+
+## What this is NOT
+
+- Not a from-scratch SZL base train receipt.
+- Not ChaskaClaw (the OpenShell twin) and not NVIDIA NemoClaw.
+- Not an investor-complete product by itself; the repository and chat endpoint alone are not a meeting demo.
+- Not cryptographic verification: `/v1/tokenless/prove` compares string markers, does not rerun the loop, and does not authenticate artifact authorship.
+- Not a full passing smoke receipt for the retired 3B build: `smoke/SMOKE-HQ-LATEST.json` has a false `pass` result, and its public PASS badge covered only the 3B lane.
+- Not under current feature expansion: further Chaska feature and card expansion is deferred by owner decision.
 
 ## License
 
